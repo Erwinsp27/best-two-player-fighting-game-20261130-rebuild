@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lantern Clash: Duel at the Night Market</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160f24; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { width: min(100vw, 177.78vh); max-width: 1280px; }
+  canvas { display: block; width: 100%; height: auto; background: #2b1a4d; }
+  #bar { display: flex; gap: 12px; justify-content: center; padding: 8px; }
+  button { font: bold 16px sans-serif; padding: 8px 18px; border-radius: 8px; border: 2px solid #f2c14e; background: #241a33; color: #fff7e6; cursor: pointer; }
+  button:hover { background: #3a2a55; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Clash fighting game"></canvas>
+  <div id="bar">
+    <button id="startBtn" type="button">Start / Rematch (Enter)</button>
+    <button id="muteBtn" type="button">Sound: on (M)</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
